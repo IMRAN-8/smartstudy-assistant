@@ -70,7 +70,7 @@ smartstudy-assistant/
 - Imran Hosen
 - Portfolio: imran-8.github.io
 - GitHub: [@imran-8](https://github.com/IMRAN-8)
-- Email: shahriarimran3315@gmail.com
+- Email: imranhosen3315@gmail.com
 
 ## 📄 License
 This project is licensed under the MIT License.
